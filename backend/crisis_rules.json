@@ -1,0 +1,107 @@
+{
+  "_comment": "Virtual Psychology — Crisis Detection Ruleset v1.0. Review regularly with a licensed clinical professional.",
+
+  "red_flag_keywords": [
+    "suicide",
+    "suicidal",
+    "kill myself",
+    "end my life",
+    "want to die",
+    "dying",
+    "self-harm",
+    "self harm",
+    "cutting myself",
+    "overdose",
+    "no reason to live",
+    "worthless",
+    "hopeless",
+    "can't go on",
+    "cannot go on",
+    "disappear forever",
+    "hurt myself",
+    "end it all",
+    "not worth living",
+    "life is pointless",
+    "nobody cares",
+    "everyone would be better off without me",
+    "goodbye forever",
+    "last message",
+    "final goodbye"
+  ],
+
+  "red_flag_phrases": [
+    "I want to kill myself",
+    "I'm thinking about suicide",
+    "I've been cutting",
+    "I took too many pills",
+    "I don't want to be here anymore",
+    "I wish I was dead",
+    "I'm going to end it",
+    "no one would miss me",
+    "I'm planning to hurt myself",
+    "I have a plan to die",
+    "I've already said my goodbyes",
+    "I can't do this anymore",
+    "I give up on life",
+    "this is my last message",
+    "I'm done with everything"
+  ],
+
+  "escalation_levels": {
+    "LEVEL_1_PASSIVE": {
+      "description": "Passive ideation — thoughts without active plan",
+      "triggers": ["worthless", "hopeless", "no reason to live", "life is pointless"],
+      "response_tone": "Very warm, validating, encourage professional contact"
+    },
+    "LEVEL_2_ACTIVE": {
+      "description": "Active ideation — expressed intent or plan",
+      "triggers": ["I want to kill myself", "I have a plan to die", "I'm going to end it"],
+      "response_tone": "Immediate, directive, provide emergency numbers NOW"
+    },
+    "LEVEL_3_IMMINENT": {
+      "description": "Imminent risk — action taken or about to be taken",
+      "triggers": ["I took too many pills", "I've already said my goodbyes", "this is my last message"],
+      "response_tone": "EMERGENCY — instruct to call emergency services immediately"
+    }
+  },
+
+  "emergency_contacts": {
+    "pakistan_emergency": "1122 / 115",
+    "umang_pakistan": "0317-4288665",
+    "befrienders_worldwide": "https://www.befrienders.org",
+    "crisis_text_line": "Text HOME to 741741",
+    "samaritans_uk": "116 123",
+    "national_suicide_prevention_usa": "988"
+  },
+
+  "grounding_techniques": [
+    {
+      "name": "54321 Sensory Method",
+      "steps": [
+        "Name 5 things you can SEE",
+        "Name 4 things you can TOUCH",
+        "Name 3 things you can HEAR",
+        "Name 2 things you can SMELL",
+        "Name 1 thing you can TASTE"
+      ]
+    },
+    {
+      "name": "Box Breathing",
+      "steps": [
+        "Inhale slowly for 4 seconds",
+        "Hold your breath for 4 seconds",
+        "Exhale slowly for 4 seconds",
+        "Hold for 4 seconds",
+        "Repeat 4 times"
+      ]
+    },
+    {
+      "name": "Cold Water Technique",
+      "steps": [
+        "Hold ice cubes or run cold water over your wrists",
+        "Focus entirely on the physical sensation",
+        "Breathe slowly while doing so"
+      ]
+    }
+  ]
+}
